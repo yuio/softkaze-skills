@@ -152,4 +152,4 @@ The one of the clipboard of InLevels:
 For a view from nothing, `--replace` with a whole project; or, to keep what there is, add next to it, to the right or below the components it has.
 
 ## Showing a project to the user
-`InLevels.exe "<file>.inlv"` opens the project in a window, or brings to the front the one that has it.
+`InLevels.exe "<file>.inlv"` opens the project in a window, or brings to the front the one that has it, and returns at once, without waiting for the window. To know it was shown, add `--wait SECONDS`: it waits for a window with that project and ends with 0 when it is there, 2 when it is not.
