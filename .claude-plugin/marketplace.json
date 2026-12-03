@@ -24,6 +24,11 @@
       "name": "inlevels",
       "source": "./plugins/inlevels",
       "description": "Read and change the projects of InLevels: make the views of audio meters the user describes"
+    },
+    {
+      "name": "diruaflow",
+      "source": "./plugins/diruaflow",
+      "description": "Read and check the projects of DiruaFlow: the payments, the forecast, and the statements of the bank against them"
     }
   ]
 }
