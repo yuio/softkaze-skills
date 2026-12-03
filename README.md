@@ -12,7 +12,7 @@ and others without changes.
 | [notesinging](plugins/notesinging/skills/notesinging/SKILL.md) | Coach singing with NoteSinging: write its exercises, review the takes it records and check the voice |
 | [foldercomments](plugins/foldercomments/skills/foldercomments/SKILL.md) | Read and write the notes, fast comments and colors FolderComments keeps for folders (`.foldercomments`) |
 | [inlevels](plugins/inlevels/skills/inlevels/SKILL.md) | Make the views of audio meters the user describes in [InLevels](https://apps.microsoft.com/detail/9nv27jznmk4j), and change its projects (`.inlv`) |
-| [diruaflow](plugins/diruaflow/skills/diruaflow/SKILL.md) | Read the projects of DiruaFlow (`.dirua`): the payments due, the forecast, and the statements of the bank checked against them |
+| [diruaflow](plugins/diruaflow/skills/diruaflow/SKILL.md) | Read, check and change the projects of DiruaFlow (`.dirua`): the payments due, the forecast, and the statements of the bank checked against them |
 
 ## Install
 

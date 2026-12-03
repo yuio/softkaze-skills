@@ -1,6 +1,6 @@
 {
   "name": "diruaflow",
-  "description": "Read and check the projects of DiruaFlow: the payments, the forecast, and the statements of the bank against them",
+  "description": "Read, check and change the projects of DiruaFlow: the payments, the forecast, and the statements of the bank against them",
   "author": {
     "name": "Softkaze"
   },
